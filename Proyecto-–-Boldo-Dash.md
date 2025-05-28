@@ -75,6 +75,7 @@ Juego de plataformas rítmo en 2D con competencia en línea. El nivel avanza aut
 * Interfaz minimalista y funcional.
 
 > [Aspecto gráfico](https://github.com/ArenasTI/Boldo-Dash/blob/main/images/img%202.png)
+
 > [Menú del juego](https://github.com/ArenasTI/Boldo-Dash/blob/main/images/img3.png)
 
 ### 3.3 Controles del juego

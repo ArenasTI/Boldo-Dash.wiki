@@ -65,7 +65,7 @@ El proyecto "Boldo Dash" tendrá modo de un jugador y multijugador. Se desarroll
 
 Juego de plataformas rítmo en 2D con competencia en línea. El nivel avanza automáticamente al ritmo de la música. Los jugadores deben seguir los patrones y tener reflejos para esquivar obstáculos. Incluye modo práctica sin penalización.
 
-> [Icono del juego]()
+> [Icono del juego](https://github.com/ArenasTI/Boldo-Dash/blob/main/images/img%201.png)
 
 ### 3.2 Vista y aspecto gráfico
 
@@ -74,9 +74,8 @@ Juego de plataformas rítmo en 2D con competencia en línea. El nivel avanza aut
 * Personajes con animaciones fluidas.
 * Interfaz minimalista y funcional.
 
-> [Aspecto gráfico]()
-
-> [Menú del juego]()
+> [Aspecto gráfico](https://github.com/ArenasTI/Boldo-Dash/blob/main/images/img%202.png)
+> [Menú del juego](https://github.com/ArenasTI/Boldo-Dash/blob/main/images/img3.png)
 
 ### 3.3 Controles del juego
 

@@ -67,6 +67,8 @@ Juego de plataformas rítmo en 2D con competencia en línea. El nivel avanza aut
 
 ![Image](https://github.com/user-attachments/assets/a9a1e04e-8389-43a9-b05f-a4a959b068f4)
 
+Ícono del Juego
+
 ### 3.2 Vista y aspecto gráfico
 
 * Fondos con colores brillantes y animaciones al ritmo de la música.
@@ -76,7 +78,11 @@ Juego de plataformas rítmo en 2D con competencia en línea. El nivel avanza aut
 
 ![Image](https://github.com/user-attachments/assets/fd8274b7-2fad-4c7e-a801-13fea0519ab9)
 
+Menú del juego
+
 ![Image](https://github.com/user-attachments/assets/05b89100-a7e2-43cc-8620-469e498ee8b5)
+
+Aspecto gráfico
 
 ### 3.3 Controles del juego
 
